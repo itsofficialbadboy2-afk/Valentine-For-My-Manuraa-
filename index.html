@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Warm Hugs 🫂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="wrapper">
+        <div id="stage1" class="container">
+            <h1 class="snap-pulse" style="color: var(--promise-purple); margin-bottom: 25px;">A Gift for You... </h1>
+            <div class="minimal-deck">
+                <div class="deck-vents"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="deck-window">
+                    <div class="insert-guide" id="guide-text"></div>
+                    <div id="main-cassette" class="minimal-cassette pulse-little">
+                        <div class="cassette-label">
+                            <div class="label-top"></div>
+                            <div class="label-content">
+                                <span class="tape-title">FOR MY MANURAA</span>
+                                <div class="tape-reels">
+                                    <div class="reel"><div class="spoke"></div></div>
+                                    <div class="reel"><div class="spoke"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="deck-controls-row">
+                    <div class="btn-cluster">
+                        <button id="load-btn" class="deck-action-btn load-style" onclick="slideTape()">LOAD</button>
+                        <button id="deck-play-btn" class="deck-action-btn play-style" onclick="flipToStage2()" disabled>START</button>
+                    </div>
+                    <div class="deck-info">
+                        <div id="deck-counter" class="counter-box">00:00</div>
+                        <div class="status-light" id="status-light"></div>
+                    </div>
+                </div>
+                <div class="brand-footer">
+                    <div class="mini-slider"><div class="slider-knob"></div></div>
+                    <span class="brand-name">RETRO-RECORDER</span>
+                </div>
+            </div>
+            <p id="instruction-text" style="color: var(--promise-purple); margin-top: 20px;">Step 1: Press LOAD</p>
+        </div>
+
+        <div id="stage2" class="container hidden">
+            <div class="letter-card">
+                <h2 style="color:var(--promise-dark); margin:0;">Happy Valentine My Love<span class="snap-pulse" style="display:inline-block;">🎀💖</span></h2>
+                <p style="font-size: 17px; color: var(--promise-dark);">Everything about you is precious … perfect in a way I can’t even explain …
+
+like you said, you’re an angel … and please don’t ever let anyone make you doubt that … don’t let the world convince you you’re anything less than a magic …
+
+you don’t just make the day shine brighter … you make it worth waking up to … you are my 11:11 wish … and the reason 5:45am doesn’t feel so early anymore …
+
+I love you … and this is forever …</p>
+
+                <div class="player-card" id="playerCard">
+                    <div class="player-top">
+                        <div class="art-wrapper">
+                            <img src="cover.jpg" alt="Art" id="albumArt" class="album-art mystery">
+                            <div id="mysteryOverlay" class="mystery-overlay">🎁</div>
+                        </div>
+                        
+                        <div class="song-info">
+                            <span id="songName" class="song-name">Guess the song?</span>
+                            <span id="artistName" class="artist-name">Artist: ???</span>
+                        </div>
+                        <button id="playBtn" class="play-btn">▶</button>
+                    </div>
+
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <div class="time-info">
+                        <span id="currentTime">0:00</span>
+                        <span id="duration">0:00</span>
+                    </div>
+
+                    <div class="controls reveal-hidden" id="extraControls">
+                        <button id="lyricsToggleBtn" class="btn" onclick="toggleLyrics()">Our Story</button>
+                        <button class="btn" onclick="showSurprise()">Watch Video</button>
+                    </div>
+
+                    <div id="lyricsPanel">
+                        <strong>This is our story:</strong><br><br>
+                        Do you remember this song, Manuraa…? <br><br>
+                        This is how we started… we started sending meme of this song to each other ... that symmetric face meme ... this was where you started teasing me… where I started falling without even knowing…<br><br>
+                        I sent you that video of me in this song… you saved it… made a meme out of it… and I begged you to delete it… but you didn’t… you just kept teasing me… and I secretly loved it…<br><br>
+                        And do you remember those “Achha Ji – Hanji” lines we used to send to each other…? And you randomly appreciated my flirting skills… I don’t know if I told you then or not, but I was shocked… because that was my first time flirting with someone…<br><br>
+                        I remember when you asked me to come to Rizan Hotel or somewhere… but I couldn’t… because mom said I should stay at home… and I stayed at home… I wish I had come… that would have been our first date… but it’s okay… we met on Holi… and hey, timro WhatsApp DP ma vako same Crocs haina…? I just remember the Crocs, you know… we were so happy together…<br><br>
+                        I know I ruined everything… I know sorry is a small word… and I know I wasn’t the lover you deserved… I messed up… I lost us…<br><br>
+                        But I am weak when it comes to you… weak enough to beg one last time… because I don’t want a life where you’re just a memory… I don’t want you to be someone I lost while growing up…<br><br>
+                        I want you to be the person I grow old with… I want my kids to have your eyes… your smile… even your stubborn little attitude…<br><br>
+                        Tour got postpone so we can meet tomorrow… let’s meet like we never left… like we’re just two idiots flirting again over the same song…<br><br>
+                        I don’t want anyone else… I just want to end with you…<br><br>
+                        I know it won’t be easy for you… and I know I haven’t always understood you the way I should have… I didn’t really ask how you were feeling… and that’s on me… but I promise I will now… I’m learning… I’m trying… and I truly want to understand you…<br><br>
+
+You can tell me everything… even if it’s hard… even if it hurts… I’m here for it… I’m here for you…<be><br><br>
+
+I just want to be someone who makes you feel safe… comfortable… understood… and cared for… always…
+<br><br>
+                        <strong>I love you…</strong>
+                    </div>
+                    <audio id="myAudio" src="mysong.mp3" preload="auto"></audio>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="surpriseModal" class="modal-overlay hidden" onclick="closeSurprise()">
+        <div class="modal-content">
+            <h2 style="color: var(--promise-purple);">Close your eyes...</h2>
+            <p style="font-size: 22px; color: var(--promise-dark);">...and imagine us instead. 🫂✨</p>
+            <button class="btn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
